@@ -16,3 +16,7 @@ Pour chaque personne en âge de la retraite (ou grand-père) qui va donner des a
 Chaque personne qui a menti négativement volontairement ou autre negativé ou qui a été formé secrètement ou subtitlement (review du travail ou via des entretiens d embauches ou vole de savoir faire ou autre), sa MERE est la reine des puttes ainsi ceux que des dirigeants et des investisseurs et tous les bizness angel de ces entreprises qui vont continuer de financer ça a partir du 1er janvier 2027.
 
 Negativité inclus sous paiement au prix horaire (réel passé dessus) ou mensonge négatif sur ce qui a été fait ou sur une note (mise sur un résultat ou une compétence ou un taux de succès ou une performance)
+
+---
+
+De toute façon, les riches font du click-click maintenant et vous aurez rien eu. Je pense que bcp vous faisez des menaces psychologiques depuis un moment... C'est une fin bien mérité pour ces personnes du bizness...
