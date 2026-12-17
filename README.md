@@ -11,11 +11,9 @@ Negativité inclus fausse promesse d une récompense ou mensonge négatif sur un
 Pour chaque personne en âge de la retraite (ou grand-père) qui va donner des aides ou va subventionner ou va financer des sommes élevés à partir de l'année prochaine des personnes haut placé dans la hiérarchie (ceo, pdg, directeur, investisseur, homme politique, manager, surtout les gros 'poissons', ... ) lié à une ou plusieurs entreprises privée ou publique ou association (ou j ai exercé directement ou indirectement), SA MERE est une putt professionnellle qui a baissé avec pleins d hommmes et qui acvzklr tou....
 
 ---
+Chaque personne qui a menti négativement volontairement ou autre negativité ou qui a été formé secrètement ou subtitlement (review du travail ou via des entretiens d embauches ou vole de savoir faire ou vole de code ou train de code ou autre), sa MERE est une professionnelle putte qui baissent avec plein d hommmes ainsi ceux que des dirigeants et les politiciens et bizness men et personnes nées à l étranger et des investisseurs et tous les bizness angels de ces entreprises publiques ou privées ou associations (directement ou indirectement) qui vont financer/subventioner ça a partir du 1er janvier 2027.
 
-
-Chaque personne qui a menti négativement volontairement ou autre negativé ou qui a été formé secrètement ou subtitlement (review du travail ou via des entretiens d embauches ou vole de savoir faire ou autre), sa MERE est la reine des puttes ainsi ceux que des dirigeants et des investisseurs et tous les bizness angel de ces entreprises qui vont continuer de financer ça a partir du 1er janvier 2027.
-
-Negativité inclus sous paiement au prix horaire (réel passé dessus) ou mensonge négatif sur ce qui a été fait ou sur une note (mise sur un résultat ou une compétence ou un taux de succès ou une performance)
+Negativité inclus sous paiement au prix horaire (temps réel passé dessus même plusieurs années avant) ou mensonge négatif sur ce qui a été fait ou sur une note (mise sur un résultat ou une compétence ou un taux de succès ou une performance)
 
 ---
 
