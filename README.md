@@ -17,4 +17,12 @@ Negativité inclus sous paiement au prix horaire (temps réel passé dessus mêm
 
 ---
 
+Pour chaque personne qui a financé ou subventioné des grosses sommes une ou plusieurs entreprises privée ou publique ou scolaire ou j ai exercé directement ou indirectement, si ces personnes financent ou subventionent ces entreprises ou des nouvelles après le 1er janvier 2027 (lié aux mauvaises personnes qui ont participé a une ou plusieurs negativités lié a mon travail inclus précarité ou précarité contractuel ou autre forme de précarité, sous paiement horaire inclus ce qui a été fait y a quelques années, burn out la meme année fiscale, vole de savoir faire,  train du code, se former secretement ou subtilement a bas coût ou prendre du savoir faire lors des entretiens d embauches ou avoir été une sorte de gohst writer chez eux ou note de compétences ou note réputation ou intention de nuire à la note de compétence ou note de résultat ou autre mensonge negatif ou fausse preuve afin de nuir, inclus les personnes liés aux établissements bancaires ou établissements publiques), SA MERE est une putte professionnelle qui baissent avec plein d hommmes et qui avxal..
+
+(inclus si les banques qui les soutiennent les financent encore après le 1er janvier 2027, la MERE de chaque ceo / pdg / owner de chaque banque est une puttain professionnelle qui baissent avc plaim d hommmes et qui acvzklr tou) 
+
+(inclus toutes les subsidiaries de ces entreprises dans le monde)
+
+---
+
 De toute façon, les riches font du click-click maintenant et vous aurez rien eu. Je pense que bcp vous faisez des menaces psychologiques depuis un moment... C'est une fin bien méritée pour ces personnes du bizness...
