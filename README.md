@@ -12,6 +12,12 @@ Pour chaque personne en âge de la retraite (ou grand-père) qui va donner des a
 
 ---
 
+Tant que mon projet à 1 personne avec une note de qualité élevé n est pas sorti, à partir du 21 décembre 2026, chaque personne que je forme ou enseigne secretement ou subtilement, SA MERE et celle des personnes haut placé qui le gèrent (dirigerant, biznessman, financeur, investisseur, bizness angel, fond d investissement, banquier, avocat, personnes liés aux établissements scolaires, ...) est une putte professionnelle qi baisse avec plein d hommmes et qui avalr tout le fout... 
+
+(toujours fais a une persone par moi-même et avec une note de qualité élevé comme prévu depuis longtemps)
+
+---
+
 Tant que mon projet à 1 personne avec une note de qualité élevé n est pas sorti,  à partir du 1er janvier 2027, chaque personne qui donnera une ou plusieurs levé de fond à une entreprise ou financera/subventionera une entreprise privée ou publique (de proximité géographique de mon entreprise ou mon ancienne entreprise ou proximité géographique de mes ancien lieu d entreprise/professionnel/travail/mission ou proximité géographique de mon lieu de naissance ou proximité géographique d'établissement scolaire ou j ai étudié depuis ma naissance), SA MERE est une putte professionnelle qi baisse avec plein d hommmes et qui avalr tout le fout... 
 
 (toujours fais a une persone par moi-même et avec une note de qualité élevé comme prévu depuis longtemps)
