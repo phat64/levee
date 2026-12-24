@@ -30,11 +30,23 @@ Negativité inclus sous paiement au prix horaire (temps réel passé dessus mêm
 
 ---
 
+
+
+
 Pour chaque personne qui a financé ou subventioné des grosses sommes une ou plusieurs entreprises privée ou publique ou scolaire ou j ai exercé directement ou indirectement, si ces personnes financent ou subventionent ces entreprises ou des nouvelles après le 1er janvier 2027 (lié aux mauvaises personnes qui ont participé a une ou plusieurs negativités lié a mon travail inclus précarité ou précarité contractuel ou autre forme de précarité, sous paiement horaire inclus ce qui a été fait y a quelques années, burn out la meme année fiscale, vole de savoir faire,  train du code, se former secretement ou subtilement a bas coût ou prendre du savoir faire lors des entretiens d embauches ou avoir été une sorte de gohst writer chez eux ou note de compétences ou note réputation ou intention de nuire à la note de compétence ou note de résultat ou autre mensonge negatif ou fausse preuve afin de nuir, inclus les personnes liés aux établissements bancaires ou établissements publiques), SA MERE est une putte professionnelle qui baissent avec plein d hommmes et qui avxal..
 
 (inclus si les banques qui les soutiennent les financent encore après le 1er janvier 2027, la MERE de chaque ceo / pdg / owner de chaque banque est une puttain professionnelle qui baissent avc plaim d hommmes et qui acvzklr tou le fiutr) 
 
 (inclus toutes les subsidiaries de ces entreprises dans le monde)
+
+---
+
+A partir du 1er janvier 2027, pour chaque personne qui a investit des sommes élevés sur un ou plusieurs projet(s) sur lesquels j'ai participé dans le passé à plusieurs personnes dans le passé, SA MERE est une putt professionnellle qui baissent avec plein d hommmes et qui acvzklr tou le fou si ils continuent à financer / investir / subventionner un ou plusieurs même projets ou une ou plusieurs même entreprise privée(s) ou publique(s) ou j'ai exercé directement ou indirectement
+
+(inclus les subsidiaries et toutes les entreprises dans le monde) 
+
+(motif : engagement non respecté ou fausse information négative sur resultats
+ / performance / competence ou retard / absence de paiement volontaire ou contrat broken / précarité / durée courte ou 'vole' de savoir faire ou 'assimilé à du vole de savoir faire ou propriété intellectuelle' ou 'trop bonne négociation du prix ou des clauses du contrat par rapport aux gains ou résultat ou compétence ou taux de succes' ou sous paiement horaire inclus le temps passé dessus même plusieurs années avant ou autre)
 
 ---
 
