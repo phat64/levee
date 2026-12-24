@@ -46,7 +46,7 @@ A partir du 1er janvier 2027, pour chaque personne qui a investit des sommes él
 (inclus les subsidiaries de toutes ces entreprises dans le monde) 
 
 (motif : engagement non respecté ou fausse information négative sur resultats
- / performance / competence ou retard / absence de paiement volontaire ou contrat broken / précarité / durée courte ou 'vole' de savoir faire ou 'assimilé à du vole de savoir faire ou vole de code' ou 'trop bonne négociation du prix ou des clauses du contrat par rapport aux gains ou résultat ou compétence ou taux de succes' ou sous paiement horaire inclus le temps passé dessus même plusieurs années avant ou autre)
+ / performance / competence ou retard / absence de paiement volontaire ou contrat broken / précarité / durée courte ou 'vole' de savoir faire ou 'assimilé à du vole de savoir faire ou vole de code source' ou 'trop bonne négociation du prix ou des clauses du contrat par rapport aux gains ou résultat ou compétence ou taux de succes' ou sous paiement horaire inclus le temps passé dessus même plusieurs années avant ou autre)
 
 ---
 
