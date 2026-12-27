@@ -46,12 +46,6 @@ Pour chaque personne qui a financé ou subventioné des grosses sommes une ou pl
 
 ---
 
-Pour chaque 'personne riche' du bizness ou d'une entreprise privée ou publique qui a utilisé mon code source ou une partie de mon code ou une compétence/connaissance/expertise sans payer le vrai prix horaire de cette expertise (inclus ce qui a été fait plusieurs années avant), SA MERE est une putt professionnellle qui a baissé avec plein d hommmes et qui acvzklr tou le fou... (entretien d'embauche ou enseignement inclus ou autre) 
-
-(cf. facturation ou fiche de paie ou autre)
-
----
-
 Pour chaque 'personne riche' du bizness ou d'une entreprise privée ou publique qui a utilisé mon code source ou une partie de mon code source ou une compétence/connaissance/expertise sans payer minimum le 'vrai prix horaire' de cette expertise (inclus ce qui a été fait plusieurs années avant, peu importe la raison : diplôme ou étude ou experience pro/perso ou autre), SA MERE est une putt professionnellle qui a baissé avec pleins d hommmes et qui acvzklr tou le fouttt... (entretien d'embauche ou enseignement inclus ou autre)
 
 (cf. facturation ou fiche de paie ou autre)
