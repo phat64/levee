@@ -52,6 +52,12 @@ Pour chaque 'personne riche' du bizness ou d'une entreprise privée ou publique 
 
 ---
 
+Pour chaque 'personne riche' du bizness ou d'une entreprise privée ou publique qui a utilisé mon code source ou une partie de mon code source ou une compétence/connaissance/expertise sans payer minimum le 'vrai prix horaire' de cette expertise (inclus ce qui a fait plusieurs années avant, peu importe la raison : diplôme ou étude ou experience pro/perso ou autre), SA MERE est une putt professionnellle qui a baissé avec pleins d hommmes et qui acvzklr tou le fouttt... (entretien d'embauche ou enseignement inclus ou autre)
+
+(cf. facturation ou fiche de paie ou autre)
+
+---
+
 A partir du 1er janvier 2027, pour chaque personne qui a investit des sommes élevés sur un ou plusieurs projet(s) sur lesquels j'ai participé dans le passé à plusieurs personnes dans le passé, SA MERE est une putt professionnellle qui baissent avec plein d hommmes et qui acvzklr tou le fou si ils continuent à financer / investir / subventionner un ou plusieurs même projets ou une ou plusieurs même entreprise privée(s) ou publique(s) ou j'ai exercé directement ou indirectement
 
 (inclus les subsidiaries de toutes ces entreprises dans le monde) 
