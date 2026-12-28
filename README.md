@@ -52,6 +52,14 @@ Pour chaque 'personne riche' du bizness ou d'une entreprise privée ou publique 
 
 ---
 
+Chaque personne qui a participé à une 'note scolaire ou professionnelle ou autre très louche et négative' ou négativité ou 'intention de nuire', SA MERE est une putt professionnellle qui baissent avec plein d hommmes et qui avzlent tou le foot..
+
+CHAQUE PROF OU PROFESSIONEL OU HOMME D AFFAIRE OU PERSONNE HAUT PLACE QUI A PARTICIPÉ À CA (OU INTENTION DE NUIRE), SA MERE EST UNE PUTTE PROFESSIONNELLE QUI BAISSENT AVFC PLEIN D HOMMMES ET QUI AVALE TOU LE FOOTT ET LUI ET TOUS SES DESCENDENTS MALES ET FEMMELLES DÉJÀ NÉE ET QUI NAITERONT SONT TOUS DES PÉDOPHILES
+
+(negativité inclus sous paiement horaire de ce qui a été livré même ce qui a été fait plusieurs années avant la signature du contrat ou contrat moins bien que les ingénieurs diplômés d une grande école peu importe la raison : diplôme ou étude ou experience professionnelle ou autre) 
+
+---
+
 A partir du 1er janvier 2027, pour chaque personne qui a investit des sommes élevés sur un ou plusieurs projet(s) sur lesquels j'ai participé dans le passé à plusieurs personnes dans le passé, SA MERE est une putt professionnellle qui baissent avec plein d hommmes et qui acvzklr tou le fou si ils continuent à financer / investir / subventionner un ou plusieurs même projets ou une ou plusieurs même entreprise privée(s) ou publique(s) ou j'ai exercé directement ou indirectement
 
 (inclus les subsidiaries de toutes ces entreprises dans le monde) 
