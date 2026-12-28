@@ -60,6 +60,19 @@ CHAQUE PROF OU PROFESSIONEL OU HOMME D AFFAIRE OU PERSONNE HAUT PLACE QUI A PART
 
 ---
 
+À partir du 1er janvier 2027, toute personne qui était avec moi dans un projet à plusieurs personnes dans le passé et qui donneront / obtiendront une ou plusieurs levée(s) de fond ou du financement ou une subvention, LEUR MERE est une putt professionnellle qui baissent avec plein d hommmes et qui acvzklr tou le fout...
+
+(Aussi bien ceux qui donnent cet argent que ceux qui reçoient cet argent)
+
+
+Ainsi que les dirigeants et les directeurs et les boss et owners et leaders et personnes haut placé et les investisseurs et surtout les personnes connues ou personnalités publiques ou les influenceurs ou creative director ou game designer ou producer ou les semi-influenceurs lié à ça...
+
+(professeur ou tuteur de stage ou projet étudiant ou entrepreneurs/biznessman/investizseurs/enseignants/professionnels/étudiants/personnes à qui j'ai enseigné ou personne qui s est formée subtilement/secretement inclus) 
+
+(male ou femelle)
+
+---
+
 A partir du 1er janvier 2027, pour chaque personne qui a investit des sommes élevés sur un ou plusieurs projet(s) sur lesquels j'ai participé dans le passé à plusieurs personnes dans le passé, SA MERE est une putt professionnellle qui baissent avec plein d hommmes et qui acvzklr tou le fou si ils continuent à financer / investir / subventionner un ou plusieurs même projets ou une ou plusieurs même entreprise privée(s) ou publique(s) ou j'ai exercé directement ou indirectement
 
 (inclus les subsidiaries de toutes ces entreprises dans le monde) 
