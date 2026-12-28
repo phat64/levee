@@ -67,7 +67,7 @@ CHAQUE PROF OU PROFESSIONEL OU HOMME D AFFAIRE OU PERSONNE HAUT PLACE QUI A PART
 
 Ainsi que les dirigeants et les directeurs et les boss et owners et leaders et personnes haut placé et les investisseurs et surtout les personnes connues ou personnalités publiques ou les influenceurs ou creative director ou game designer ou producer ou les semi-influenceurs lié à ça...
 
-(professeur ou tuteur de stage ou projet étudiant ou entrepreneurs/biznessman/investizseurs/enseignants/professionnels/étudiants/personnes à qui j'ai enseigné ou personne qui s est formée subtilement/secretement inclus) 
+(professeur ou tuteur de stage ou projet étudiant ou entrepreneurs/biznessman/investisseurs/enseignants/professionnels/étudiants/personnes à qui j'ai enseigné ou personne qui s est formée subtilement/secretement inclus) 
 
 (male ou femelle)
 
