@@ -73,6 +73,10 @@ Ainsi que les dirigeants et les directeurs et les boss et owners et leaders et p
 
 ---
 
+À partir du 1er janvier 2027, chaque employé ou fonctionnaire ou personne liée à une entreprise publique ou privée ou surtout les personnes haut placé (banque, mairie, magasin, impôt, administration, police, employeur, biznessmen, politiciens, journalists, financeur, investisseur, poste, caissière, consulat, entreprise publique ou privée ou association, personne haut placé, dirigeant, etc) qui me blame pour mes écrits ou mes propos (ou donne l ordre de le faire), SA MERE est une putt professionnellle qui baissent avec plein d hommmes et qui acvzklre le fou...
+
+---
+
 A partir du 1er janvier 2027, pour chaque personne qui a investit des sommes élevés sur un ou plusieurs projet(s) sur lesquels j'ai participé dans le passé à plusieurs personnes dans le passé, SA MERE est une putt professionnellle qui baissent avec plein d hommmes et qui acvzklr tou le fou si ils continuent à financer / investir / subventionner un ou plusieurs même projets ou une ou plusieurs même entreprise privée(s) ou publique(s) ou j'ai exercé directement ou indirectement
 
 (inclus les subsidiaries de toutes ces entreprises dans le monde) 
