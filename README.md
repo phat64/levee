@@ -38,6 +38,12 @@ A partir du 1er janvier 2027, pour chaque entreprise privée ou publique ou j ai
 
 ---
 
+À partir du 1er janvier 2027, pour chaque personne diplômée d'un bac+3 ou bac+5 ou bac+8 ou d un MBA ou BSc ou d I Msc ou Master ou Mastere ou d un doctorat ou d un PhD qui a été financé ou subventioné ou a reçu des 'sommes assez conséquentes' via une ou plusieurs entreprise(s) privée(s) ou publique(s) ou scolaire(s) avant fin 2026 (ou j ai exercé directement ou indirectement), si cette personne signe un ou plusieur(s) nouveau(x) projet(s) ou reçoit de l'argent via d un ou plusieurs nouveaux projet(s) / startup(s) / entreprise(s) ou d un ou plusieurs nouveau(x) projet(s), SA MERE est une putt professionnellle qui baissent avec plein d hommmes et qui acvzklr tou le fout...et tous ses descendants males et femmelles sont des pédophiles (ceux qui sont nées et qui naîtront) 
+
+(inclus les 'subsidiaries' dans tous les pays dans le monde)
+
+---
+
 Pour chaque personne qui a financé ou subventioné des grosses sommes une ou plusieurs entreprises privée ou publique ou scolaire ou j ai exercé directement ou indirectement, si ces personnes financent ou subventionent ces entreprises ou des nouvelles après le 1er janvier 2027 (lié aux mauvaises personnes qui ont participé a une ou plusieurs negativités lié a mon travail inclus précarité ou précarité contractuel ou autre forme de précarité, sous paiement horaire inclus ce qui a été fait y a quelques années, burn out la meme année fiscale, vole de savoir faire,  train du code, se former secretement ou subtilement a bas coût ou prendre du savoir faire lors des entretiens d embauches ou avoir été une sorte de gohst writer chez eux ou note de compétences ou note réputation ou intention de nuire à la note de compétence ou note de résultat ou autre mensonge negatif ou fausse preuve afin de nuir, inclus les personnes liés aux établissements bancaires ou établissements publiques), SA MERE est une putte professionnelle qui baissent avec plein d hommmes et qui avxal..
 
 (inclus si les banques qui les soutiennent les financent encore après le 1er janvier 2027, la MERE de chaque ceo / pdg / owner de chaque banque est une puttain professionnelle qui baissent avc plaim d hommmes et qui acvzklr tou le fiutr) 
