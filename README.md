@@ -84,6 +84,12 @@ Ainsi que les dirigeants et les directeurs et les boss et owners et leaders et p
 
 ---
 
+À partir du 1er janvier 2027, pour chaque personne diplômée d'un bac+5 ou bac+8 ou d un MBA ou Msc ou Master ou Mastere ou d un doctorat ou d un PhD qui a été financé ou subventioné ou a reçu des 'sommes assez conséquentes' via une ou plusieurs entreprise(s) privée(s) ou publique(s) ou scolaire(s) avant fin 2026 (ou j ai exercé directement ou indirectement), si cette personne signe un ou plusieur(s) nouveau(x) projet(s) ou reçoit de l'argent via d un ou plusieurs nouveaux projet(s) / startup(s) / entreprise(s) ou d un ou plusieurs nouveau(x) projet(s), SA MERE est une putt professionnellle qui baissent avec plein d hommmes et qui acvzklr tou le fout...et tous ses descendants males et femmelles sont des pédophiles (ceux qui sont nées et qui naîtront) 
+
+(inclus les 'subsidiaries' dans tous les pays dans le monde)
+
+---
+
 A partir du 1er janvier 2027, pour chaque personne qui a investit des sommes élevés sur un ou plusieurs projet(s) sur lesquels j'ai participé dans le passé à plusieurs personnes dans le passé, SA MERE est une putt professionnellle qui baissent avec plein d hommmes et qui acvzklr tou le fou si ils continuent à financer / investir / subventionner un ou plusieurs même projets ou une ou plusieurs même entreprise privée(s) ou publique(s) ou j'ai exercé directement ou indirectement
 
 (inclus les subsidiaries de toutes ces entreprises dans le monde) 
