@@ -111,10 +111,10 @@ A partir du 1er janvier 2027, pour chaque personne qui a investit des sommes él
 
 ---
 
-À partir du 1er janvier 2027, chaque personne diplômée d un baccalauréat ou plus en âge de la retraite qui financera / subventionnera / investira une ou plusieurs entreprise(s) privé(s) ou publique(s) ou j ai exercé directement ou indirectement dans le passé, SA MERE est une putt professionnellle qui baissent avec plein d hommmes et qui acvzklr tou le fout... 
+À partir du 1er janvier 2027, chaque personne diplômée d un baccalauréat ou plus en âge de la retraite qui financera / subventionnera / investira dans une ou plusieurs entreprise(s) privé(s) ou publique(s) ou j ai exercé directement ou indirectement dans le passé, SA MERE est une putt professionnellle qui baissent avec plein d hommmes et qui acvzklr tou le fout... 
 
 
-(inclus les 'subsidiaries' dans tous les pays dans le monde)
+(inclus toutes les 'subsidiaries' dans tous les pays dans le monde)
 
 ---
 
