@@ -125,4 +125,8 @@ A partir du 1er janvier 2027, pour chaque personne qui a investit des sommes él
 
 ---
 
+À partir du 03 janvier 2027, pour chaque professionnel / entrepreneur / biznessmen / investisseur / politicien (mâle ou femmelle) qui a participé à me nuir directement ou indirectement , LA MERE des financeurs / investisseurs / subventionneurs / bizness angels / venture capitalists (ceux qui 'financent' un ou plusieurs de leurs projet(s) ou une ou plusieurs de leur entreprise(s) ) est une putte professionnelle qui baissent avec plein d hommmes et qui avalx tou le fout... 
+
+---
+
 De toute façon, les riches font du click-click maintenant et vous aurez rien eu. Je pense que bcp vous faisez des menaces psychologiques depuis un moment... C'est une fin bien méritée pour ces personnes du bizness...
