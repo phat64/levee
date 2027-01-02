@@ -132,6 +132,14 @@ Et tous ceux qui les financeront ou subventionneront eux et leurs descendants ma
 
 ---
 
+Pour chaque contrat signé avec quelque chose de negatif, la MERE de chaque personne haut placé et investisseur et venture capitalist est une putt professionnellle qui baissent avec plein d hommmes et qui avalx tou le fout...
+
+(male ou femelle)
+
+(inclus chaque entreprise privée ou publique ou scolaire liée à ça, partout dans le monde)
+
+---
+
 À partir du 03 janvier 2027, pour chaque professionnel / entrepreneur / biznessmen / investisseur / politicien (mâle ou femmelle) qui a participé à me nuir directement ou indirectement , LA MERE des financeurs / investisseurs / subventionneurs / bizness angels / venture capitalists (ceux qui 'financent' un ou plusieurs de leurs projet(s) ou une ou plusieurs de leur entreprise(s) ) est une putte professionnelle qui baissent avec plein d hommmes et qui avalx tou le fout... 
 
 ---
