@@ -116,6 +116,13 @@ A partir du 1er janvier 2027, pour chaque personne qui a investit des sommes él
 
 (inclus toutes les 'subsidiaries' dans tous les pays dans le monde)
 
+
+---
+
+Chaque professionnel (male ou femellle) qui a été nuisible à sortir ce projet tres qualité à 1 personne (à été formée secretement ou subtilement ou a reçu des sommes importantes avant le 31. 12. 2026), SA MERE est une putte professionnelle qui baissent avec plein d hommmes et qui se faitt enculé et qui acvzklr toule fout  et tous ses descendants males et femmelles sont tous des pédophiles (qui sont née et qui naîtront)...
+
+Et tous ceux qui les financeront ou subventionneront eux et leurs descendants males et femmelles (qui sont née et qui naîtront), leur MERE (des financeurs) est une putte professionnelle qui baissent avec plein d hommmes et qui se faitt enculé et qui acvzklr tou le fout et tous ses descendants males et femmelles sont tous des pédophiles (qui sont née et qui naîtront)...
+
 ---
 
 À partir du 1er janvier 2027, pour chaque personne diplômée d un bac+3 ou d'un bac+5 ou bac+8 ou d un MBA ou Msc ou Master ou Mastere ou d un doctorat ou d un PhD ou d un BSc qui a été financé ou a été subventioné ou a reçu des 'sommes assez conséquentes' via une ou plusieurs entreprise(s) privée(s) ou publique(s) ou scolaire(s) avant fin 2026 (ou j ai exercé directement ou indirectement), si cette personne signe un ou plusieur(s) nouveau(x) projet(s) ou reçoit de l'argent via d un ou plusieurs nouveaux projet(s) / startup(s) / entreprise(s) ou d un ou plusieurs nouveau(x) projet(s) ou stoppe ou pause assez long temp le paiement d un projet à 1 personne, SA MERE est une putt professionnellle qui baissent avec plein d hommmes et qui acvzklr tou le fout...et tous ses descendants males et femmelles sont des pédophiles (ceux qui sont nées et qui naîtront)
